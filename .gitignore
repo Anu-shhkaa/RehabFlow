@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files - NEVER COMMIT THESE
+.env
+.env.local
+.env.production
+.env.development
+*/.env
+backend/.env
+frontend/.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets.toml
+token.json
+credentials.json
